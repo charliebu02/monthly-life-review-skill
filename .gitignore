@@ -1,0 +1,18 @@
+# Personal data & exports (NEVER commit personal logs)
+*.csv
+*.xlsx
+*.xls
+user-profile.md
+HISTORY.md
+
+# Personal monthly reports (allow examples/ only)
+20??-??.md
+!examples/*.md
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/
+.idea/
